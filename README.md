@@ -12,7 +12,7 @@ Clusters FastBuilder replays from the Minecraft server McPlayHD.net by how the p
   - `03_data-analysis`: per-mode clustering (StandardScaler → PCA → k-means)
   - `04_cluster_labeling`: turns 1200+ hand-labeled replays into per-cluster technique shares and suspicious counts
   - `05_knn`: classifies a separate validation set of 10000 new replays
-- `delivery/`: what McPlayHD requested: a FastAPI classifier service, the generated Java client, the trained model (via Git LFS) and a notebook to retrain it. See [`delivery/README.md`](delivery/README.md).
+- `delivery/`: what stakeholder requested: a FastAPI classifier service, the generated Java client, the trained model (via Git LFS) and a notebook to retrain it. See [`delivery/README.md`](delivery/README.md).
 - `jupyter_docker/`, `docker-compose.yml`: the environment the notebooks run in
 
 ## run the service
