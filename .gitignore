@@ -17,3 +17,6 @@ delivery/openapi-generator-cli.jar
 
 # python bytecode caches
 __pycache__/
+
+# notes for Claude Code, local only
+CLAUDE.md
