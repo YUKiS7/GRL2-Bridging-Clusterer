@@ -14,7 +14,7 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Then put the model bundle into `models/` as `model_bundle.joblib` (see `models/README.md`). The versions in `requirements.txt` are pinned on purpose: the bundle only loads with the scikit-learn version it was saved with.
+The current model bundle `models/model_bundle.joblib` is stored with [Git LFS](https://git-lfs.com) (it's ~140 MB). Install Git LFS before cloning, or run `git lfs pull` afterwards; without it the file is only a small text pointer and the server can't load it. Other bundles go into `models/` the same way (see `models/README.md`). The versions in `requirements.txt` are pinned on purpose: the bundle only loads with the scikit-learn version it was saved with.
 
 ## run
 

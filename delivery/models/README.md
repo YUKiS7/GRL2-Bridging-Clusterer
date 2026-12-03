@@ -1,6 +1,6 @@
 # models
 
-Put the model bundle here (too big for git):
+The model bundles live here. Only `model_bundle.joblib` (the current model, `v3_noclicks`) is in the repo, stored with Git LFS (run `git lfs pull` if it is a small text file). Other `model_bundle_<version>.joblib` files are gitignored.
 
 - `model_bundle.joblib`: everything that belongs to one model, built by the training notebook `../training/train_mcplayhd_concept_bundle.ipynb` (which writes it here as `model_bundle_<version>.joblib`). It holds:
   - `model_version`: e.g. `v3_noclicks`, sent with every response

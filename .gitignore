@@ -8,9 +8,10 @@ data/
 .LSOverride
 *-pycharm-support-libs/
 
-# delivery: model files are too big for git, venv is local
+# delivery: model files are too big for git, only the live bundle goes in (via git lfs), venv is local
 delivery/models/*
 !delivery/models/README.md
+!delivery/models/model_bundle.joblib
 delivery/.venv/
 delivery/openapi-generator-cli.jar
 
